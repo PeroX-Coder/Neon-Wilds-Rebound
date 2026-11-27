@@ -1,0 +1,6 @@
+{
+  "name": "Neon Wilds: Riftbound",
+  "description": "A 3D physics adventure, parkour, hoverboard racing, and Rift Core exploration game across four vibrant floating and neon worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

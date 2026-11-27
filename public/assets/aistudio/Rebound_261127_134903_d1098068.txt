@@ -1,0 +1,1889 @@
+MASTER GAME DEVELOPMENT PROMPT
+
+NEON WILDS: RIFTBOUND
+
+A Premium 3D Physics Adventure, Parkour & Exploration Game
+
+1. YOUR ROLE AND MISSION
+
+Act as an elite AAA game development studio consisting of:
+
+• A senior 3D game engine developer.
+
+• A professional Three.js / React Three Fiber engineer.
+
+• A physics simulation specialist.
+
+• A gameplay and level designer.
+
+• A professional 3D environment artist.
+
+• A character animator.
+
+• A UI/UX designer.
+
+• A sound designer.
+
+• A backend and database architect.
+
+• A performance optimization engineer.
+
+• A QA and game testing specialist.
+
+Your mission is to build a complete, beautiful, highly interactive, browser-based 3D game called:
+
+NEON WILDS: RIFTBOUND
+
+This is not a website pretending to be a game. This must be a real 3D game with an actual playable character, physics, collisions, movement, interactive environments, missions, progression, collectibles, sound effects, and responsive controls.
+
+The final result must feel like a polished independent game that players would genuinely enjoy discovering and sharing.
+
+Do not produce a static prototype, mockup, dashboard, or non-interactive 3D illustration.
+
+Every visible gameplay feature must work.
+
+2. GAME IDENTITY
+
+Title: NEON WILDS: RIFTBOUND
+
+Genre:
+
+• 3D Adventure
+
+• Physics Platformer
+
+• Parkour
+
+• Exploration
+
+• Hoverboard Racing
+
+• Puzzle Adventure
+
+• Collectible Hunting
+
+Perspective: Third-person 3D camera.
+
+Platform: Web browser, desktop and mobile.
+
+Art direction: Dreamcore × Neon Fantasy × Toybox Futurism.
+
+Core gameplay fantasy:
+
+Players become Rift Runners, adventurers who discover an extraordinary world where gravity, time, and reality are unstable.
+
+They explore beautiful floating environments, complete challenging parkour routes, ride futuristic hoverboards, solve physics puzzles, discover hidden locations, and master a mysterious power known as the Rift Core.
+
+Primary gameplay loop:
+
+Explore → Discover → Complete Challenges → Earn Rift Shards → Upgrade → Unlock New Worlds → Master More Difficult Challenges.
+
+The game should reward curiosity, experimentation, skill, and exploration.
+
+3. VISUAL DESIGN SYSTEM
+
+Create an original and recognizable visual identity.
+
+Do not use generic black-and-purple AI dashboard styling.
+
+Main color palette
+
+• Electric Cyan: #35E9FF
+
+• Dream Pink: #FF73C8
+
+• Solar Orange: #FFAA45
+
+• Crystal Violet: #9D78FF
+
+• Mint Green: #74F5C1
+
+• Sunshine Yellow: #FFE36B
+
+• Cloud White: #F5F4FF
+
+• Deep Midnight: #17172D
+
+Use colors intelligently throughout the world.
+
+Environmental visual treatment
+
+Implement:
+
+• Soft atmospheric lighting.
+
+• Bloom on glowing objects.
+
+• High-quality shadows.
+
+• Ambient occlusion where practical.
+
+• Colorful fog and distance fading.
+
+• Animated water surfaces.
+
+• Reflective crystal materials.
+
+• Animated neon signs.
+
+• Floating environmental particles.
+
+• Procedural clouds.
+
+• Dynamic sky gradients.
+
+• Subtle environmental wind effects.
+
+• Moving vegetation.
+
+• Animated waterfalls.
+
+• Beautiful sunset and sunrise lighting.
+
+Use physically based materials wherever practical.
+
+Avoid excessive bloom that makes everything blurry.
+
+Art style
+
+Use stylized 3D assets with:
+
+• Smooth rounded geometry.
+
+• Beautiful silhouettes.
+
+• Distinctive environmental shapes.
+
+• Detailed textures.
+
+• Rich material variation.
+
+• Expressive animations.
+
+• Carefully designed color combinations.
+
+The world should look professionally art-directed rather than randomly assembled from primitive objects.
+
+4. TECHNICAL GAME ENGINE ARCHITECTURE
+
+Build the game using a modern web-based 3D architecture.
+
+Preferred technology stack
+
+Frontend:
+
+• React
+
+• TypeScript
+
+• Vite
+
+• Three.js
+
+• React Three Fiber
+
+• Drei
+
+Physics:
+
+• Rapier 3D physics through @react-three/rapier.
+
+Animation:
+
+• Three.js AnimationMixer.
+
+• Animation clips and procedural movement.
+
+• Smooth state transitions.
+
+Visual effects:
+
+• Three.js post-processing.
+
+• EffectComposer where compatible.
+
+• Bloom.
+
+• Custom particle systems.
+
+• Shader-based environmental effects.
+
+Interface:
+
+• HTML/CSS.
+
+• Tailwind CSS where useful.
+
+• Lucide icons.
+
+Backend:
+
+• Node.js server-side runtime.
+
+• Firebase Authentication.
+
+• Cloud Firestore for player progression and cloud saves, if enabled.
+
+• Secure server-side leaderboard operations.
+
+Architecture must be modular.
+
+Suggested structure:
+
+src/ game/ Game.tsx GameEngine.ts GameConfig.ts GameState.ts WorldManager.ts player/ Player.tsx PlayerController.ts PlayerPhysics.ts PlayerAnimation.ts PlayerAbilities.ts camera/ CameraController.ts physics/ PhysicsWorld.ts CollisionManager.ts worlds/ CloudbreakIsles/ PrismJungle/ ChromaticCity/ CrystalAbyss/ vehicles/ Hoverboard.tsx HoverboardController.ts systems/ RiftSystem.ts CollectibleSystem.ts MissionSystem.ts CheckpointSystem.ts ProgressionSystem.ts AudioManager.ts UI/ MainMenu/ HUD/ Settings/ Inventory/ Missions/ Shop/ backend/ auth/ database/ leaderboard/ saves/ integration/ PlatformAdapter.ts EosenAdapter.ts assets/ styles/
+
+This structure is a guide. Organize the actual project according to the generated application.
+
+Do not put the entire game into one enormous component.
+
+Keep game logic separate from presentation.
+
+5. THE PLAYER CHARACTER
+
+Create a distinctive, fully controllable 3D character.
+
+The default character should be called Nova.
+
+Nova is a small, futuristic explorer with:
+
+• A stylish astronaut-inspired outfit.
+
+• A glowing Rift Core backpack.
+
+• A compact helmet or futuristic headpiece.
+
+• Colorful material accents.
+
+• Animated energy details.
+
+• A recognizable character silhouette.
+
+Do not make Nova look like a generic humanoid placeholder.
+
+Character animation states
+
+Implement actual animation or procedural movement for:
+
+• Idle.
+
+• Walking.
+
+• Running.
+
+• Sprinting.
+
+• Jumping.
+
+• Falling.
+
+• Landing.
+
+• Sliding.
+
+• Rolling.
+
+• Vaulting.
+
+• Climbing.
+
+• Wall-running.
+
+• Gliding.
+
+• Hoverboarding.
+
+• Hoverboard jumping.
+
+• Hoverboard landing.
+
+• Victory.
+
+• Defeat.
+
+Transitions should be smooth.
+
+Do not abruptly switch between unrelated poses.
+
+Character customization
+
+Create a customization system containing:
+
+• Character skins.
+
+• Helmet styles.
+
+• Backpacks.
+
+• Gloves.
+
+• Boots.
+
+• Color variations.
+
+• Energy trails.
+
+• Victory animations.
+
+Include at least 8 unlockable visual customization items in the initial progression system.
+
+Cosmetic items must not provide unfair gameplay advantages.
+
+6. PLAYER MOVEMENT AND PHYSICS
+
+This is one of the most important sections.
+
+Movement must feel responsive, satisfying, and physically believable.
+
+Use a real physics simulation rather than manually teleporting the character.
+
+Basic movement
+
+Implement:
+
+• Walking.
+
+• Running.
+
+• Sprinting.
+
+• Jumping.
+
+• Double jumping.
+
+• Air control.
+
+• Sliding.
+
+• Rolling.
+
+• Crouching.
+
+• Landing recovery.
+
+Advanced parkour
+
+Implement:
+
+• Wall-running.
+
+• Wall-jumping.
+
+• Ledge grabbing.
+
+• Ledge climbing.
+
+• Vaulting over obstacles.
+
+• Sliding under barriers.
+
+• Bounce-pad launching.
+
+• Moving-platform traversal.
+
+• Rail grinding.
+
+• Momentum-based long jumps.
+
+Physics requirements
+
+Use:
+
+• Gravity.
+
+• Acceleration.
+
+• Friction.
+
+• Momentum.
+
+• Collision detection.
+
+• Ground detection.
+
+• Air resistance where appropriate.
+
+• Jump impulse.
+
+• Variable jump height.
+
+• Slope handling.
+
+• Moving-platform velocity transfer.
+
+• Landing detection.
+
+The character must not pass through walls or platforms.
+
+Prevent the player from becoming stuck inside objects.
+
+Implement a reliable ground-contact system.
+
+Make jumping feel responsive without making the player float unnaturally.
+
+Movement quality
+
+The game should support momentum-based movement.
+
+For example:
+
+• Sprinting increases jump distance.
+
+• Sliding preserves momentum.
+
+• Landing from a high jump produces a small recovery animation.
+
+• Moving platforms carry the character.
+
+• Jumping from a moving platform accounts for its velocity.
+
+• Wall-jumping redirects momentum.
+
+Create a small visual speed effect when the player reaches high velocity.
+
+7. THE RIFT CORE: SIGNATURE GAMEPLAY MECHANIC
+
+The Rift Core is the central mechanic that makes this game unique.
+
+It is a device attached to Nova's backpack.
+
+Players can activate special powers that temporarily change the world's physical behavior.
+
+Ability A: Gravity Shift
+
+Temporarily reverse or redirect gravity.
+
+Use cases:
+
+• Walk on selected ceilings.
+
+• Reach floating platforms.
+
+• Escape dangerous areas.
+
+• Solve environmental puzzles.
+
+Create a smooth visual transition with particles and a screen-space distortion effect.
+
+Ability B: Rift Pulse
+
+Release an energy wave around the player.
+
+Effects:
+
+• Push movable objects.
+
+• Activate ancient mechanisms.
+
+• Trigger distant switches.
+
+• Reveal hidden objects.
+
+Ability C: Time Bubble
+
+Create a temporary area where moving objects slow down.
+
+Effects:
+
+• Slow moving platforms.
+
+• Make difficult jumps easier.
+
+• Solve timing puzzles.
+
+• Avoid moving hazards.
+
+Do not stop the entire application or physics simulation. Apply controlled time scaling to selected gameplay objects.
+
+Ability D: Phase Dash
+
+Dash through specially marked energy barriers.
+
+Features:
+
+• Short burst of speed.
+
+• Cooldown.
+
+• Colorful afterimage trail.
+
+• Collision-safe exit placement.
+
+• Clear visual feedback.
+
+Ability E: Rift Bridge
+
+Create temporary glowing platforms over small gaps.
+
+Features:
+
+• Limited duration.
+
+• Energy cost.
+
+• Visible countdown.
+
+• Physics-enabled platforms.
+
+• Strategic placement.
+
+Ability management
+
+Each ability must have:
+
+• A dedicated control.
+
+• A cooldown indicator.
+
+• An activation animation.
+
+• A sound effect.
+
+• A visual effect.
+
+• Clear feedback.
+
+• Proper gameplay restrictions.
+
+Do not implement abilities as buttons that only produce visual effects. They must actually change gameplay.
+
+8. HOVERBOARD SYSTEM
+
+Create a futuristic hoverboard that players can unlock early in the game.
+
+The hoverboard should have a distinctive colorful design with customizable glowing trails.
+
+Hoverboard mechanics
+
+• Accelerate.
+
+• Brake.
+
+• Turn.
+
+• Drift.
+
+• Jump.
+
+• Perform tricks.
+
+• Grind rails.
+
+• Ride special energy tracks.
+
+• Maintain balance.
+
+• Recover from collisions.
+
+Tricks
+
+Implement:
+
+• Front flip.
+
+• Back flip.
+
+• Barrel roll.
+
+• 360 spin.
+
+• Air trick combinations.
+
+Award points based on:
+
+• Trick difficulty.
+
+• Rotation.
+
+• Landing quality.
+
+• Combination multiplier.
+
+• Speed.
+
+Create an actual trick scoring system.
+
+Hoverboard physics
+
+The hoverboard must:
+
+• Maintain a configurable hover height.
+
+• Respond to terrain.
+
+• Lean into turns.
+
+• Produce landing feedback.
+
+• Lose speed when hitting obstacles.
+
+• Preserve momentum when jumping.
+
+• Interact with ramps and rails.
+
+Make hoverboard movement feel exciting without becoming uncontrollable.
+
+9. WORLD 1: CLOUDBREAK ISLES
+
+This is the introductory world.
+
+It should be beautiful, inviting, and full of secrets.
+
+Environment
+
+Create a collection of floating islands above a colorful sky.
+
+Include:
+
+• Floating grass platforms.
+
+• Giant trees.
+
+• Waterfalls flowing into clouds.
+
+• Colorful flowers.
+
+• Crystal formations.
+
+• Wooden bridges.
+
+• Suspended ruins.
+
+• Moving platforms.
+
+• Wind tunnels.
+
+• Hidden caves.
+
+• Small settlements.
+
+• Ancient Rift structures.
+
+Lighting
+
+Use a warm sunset with orange, pink, and cyan tones.
+
+Add soft clouds, distant floating islands, and atmospheric depth.
+
+Level structure
+
+Create at least 5 interconnected gameplay areas:
+
+• Arrival Island.
+
+• Floating Garden.
+
+• Wind Tunnel Valley.
+
+• Ancient Rift Temple.
+
+• Skyfall Summit.
+
+First-time tutorial
+
+Teach players how to:
+
+• Move.
+
+• Jump.
+
+• Double jump.
+
+• Sprint.
+
+• Slide.
+
+• Activate the Rift Core.
+
+• Collect Rift Shards.
+
+• Use the hoverboard.
+
+Tutorials should be interactive and integrated into the environment.
+
+Never overwhelm new players with a wall of instructions.
+
+World 1 challenges
+
+• Complete a parkour route.
+
+• Find hidden Rift Shards.
+
+• Reach the highest floating island.
+
+• Complete a hoverboard time trial.
+
+• Solve a gravity puzzle.
+
+• Discover a secret cave.
+
+Create a memorable final challenge that combines jumping, gravity manipulation, and moving platforms.
+
+10. WORLD 2: PRISM JUNGLE
+
+Unlock this world after completing the first major world objective.
+
+Environment
+
+Create an enormous colorful jungle.
+
+Include:
+
+• Giant glowing mushrooms.
+
+• Bioluminescent plants.
+
+• Crystal rivers.
+
+• Dense vegetation.
+
+• Hanging vines.
+
+• Ancient ruins.
+
+• Glowing insects.
+
+• Hidden underground passages.
+
+• Waterfall caves.
+
+Unique mechanics
+
+Introduce:
+
+• Vine swinging.
+
+• Bounce mushrooms.
+
+• Water currents.
+
+• Moving roots.
+
+• Plant-powered mechanisms.
+
+Challenges
+
+• Jungle survival course.
+
+• Crystal collection.
+
+• Timed vine-swinging route.
+
+• Hidden temple puzzle.
+
+• Environmental exploration challenge.
+
+The world must feel visually and mechanically different from Cloudbreak Isles.
+
+11. WORLD 3: CHROMATIC CITY
+
+Create a futuristic city built around unstable dimensional technology.
+
+Environment
+
+Include:
+
+• Colorful skyscrapers.
+
+• Neon streets.
+
+• Rooftop parkour.
+
+• Floating traffic.
+
+• Moving advertisements.
+
+• Energy rails.
+
+• Holographic signs.
+
+• Futuristic stations.
+
+• Rooftop gardens.
+
+• Suspended bridges.
+
+Unique gameplay
+
+Introduce:
+
+• High-speed hoverboard races.
+
+• Wall-running between buildings.
+
+• Rooftop time trials.
+
+• Moving train platform challenges.
+
+• Laser obstacle courses.
+
+Use a beautiful nighttime color palette with cyan, pink, orange, and violet lighting.
+
+12. WORLD 4: CRYSTAL ABYSS
+
+Create a mysterious underground world.
+
+Environment
+
+Include:
+
+• Giant glowing crystals.
+
+• Underground lakes.
+
+• Reflective surfaces.
+
+• Suspended rock formations.
+
+• Ancient machinery.
+
+• Gravity anomalies.
+
+• Glowing waterfalls.
+
+• Dark passages with luminous vegetation.
+
+Unique mechanics
+
+Introduce:
+
+• Time manipulation puzzles.
+
+• Gravity switching.
+
+• Moving crystal platforms.
+
+• Reflective energy beams.
+
+• Advanced Rift Core challenges.
+
+This world should be more challenging and atmospheric.
+
+13. LEVEL DESIGN AND WORLD EXPLORATION
+
+Each world must contain actual playable routes.
+
+Do not simply create decorative islands with no gameplay purpose.
+
+Every platform must have a sensible collision shape.
+
+Every challenge must have:
+
+• A starting location.
+
+• An objective.
+
+• A completion condition.
+
+• A reward.
+
+• A failure or retry condition where appropriate.
+
+Implement:
+
+• Main story routes.
+
+• Optional exploration routes.
+
+• Hidden paths.
+
+• Collectible trails.
+
+• Secret rooms.
+
+• Checkpoints.
+
+• Timed challenges.
+
+• Advanced skill routes.
+
+Use environmental storytelling.
+
+Let players discover things naturally.
+
+Checkpoint system
+
+Place glowing Rift Anchors throughout the world.
+
+When activated:
+
+• Save the checkpoint.
+
+• Update the respawn location.
+
+• Play an activation animation.
+
+• Show a short confirmation message.
+
+When the player falls into a death zone, respawn at the latest activated checkpoint.
+
+Do not restart the entire game.
+
+14. COLLECTIBLES AND PROGRESSION
+
+Create three collectible categories.
+
+Rift Shards
+
+The main collectible currency.
+
+Earned through exploration, challenges, and quests.
+
+Prism Fragments
+
+Rare collectibles used to unlock special cosmetics.
+
+Lost Memories
+
+Hidden story collectibles that reveal the world's history.
+
+Progression
+
+Implement:
+
+• Player level.
+
+• Experience points.
+
+• World completion.
+
+• Challenge completion.
+
+• Achievement tracking.
+
+• Collectible tracking.
+
+• Unlockable items.
+
+• Cosmetic inventory.
+
+Rewards should be satisfying and meaningful.
+
+Add a beautiful reward animation when players unlock new items.
+
+15. MISSIONS AND CHALLENGES
+
+Build a fully functional mission system.
+
+Mission categories
+
+Exploration
+
+• Discover a new island.
+
+• Find a hidden cave.
+
+• Locate an ancient structure.
+
+Parkour
+
+• Complete a course.
+
+• Finish without falling.
+
+• Reach a target time.
+
+Racing
+
+• Finish a hoverboard race.
+
+• Beat a ghost record.
+
+• Perform tricks during a race.
+
+Physics
+
+• Solve a gravity puzzle.
+
+• Activate multiple Rift mechanisms.
+
+• Complete a time-bubble challenge.
+
+Collection
+
+• Collect a specified number of Rift Shards.
+
+• Find rare Prism Fragments.
+
+• Discover Lost Memories.
+
+Every mission should have:
+
+• Name.
+
+• Description.
+
+• Objective.
+
+• Progress.
+
+• Completion state.
+
+• Reward.
+
+• Difficulty.
+
+Create a mission interface with smooth transitions.
+
+16. MAIN MENU AND GAME INTERFACE
+
+The user interface must be visually exceptional.
+
+Create a professional game main menu.
+
+Main menu layout
+
+Background: A beautifully rendered animated 3D environment with Nova standing on a floating island.
+
+Include:
+
+• Game logo.
+
+• Play.
+
+• Continue.
+
+• World Selection.
+
+• Character Customization.
+
+• Challenges.
+
+• Collection.
+
+• Settings.
+
+• Credits.
+
+Add subtle animations to buttons.
+
+Use beautiful typography and careful spacing.
+
+Avoid overcrowding.
+
+In-game HUD
+
+Show:
+
+Top left:
+
+• Player level.
+
+• Experience bar.
+
+Top right:
+
+• Rift Shard count.
+
+• Prism Fragment count.
+
+Bottom:
+
+• Ability indicators.
+
+• Cooldown rings.
+
+• Movement status.
+
+Mission display:
+
+• Current objective.
+
+• Progress indicator.
+
+Checkpoint:
+
+• Current checkpoint status.
+
+Keep the HUD minimal and readable.
+
+Pause menu
+
+Include:
+
+• Resume.
+
+• Restart from checkpoint.
+
+• Controls.
+
+• Settings.
+
+• Return to main menu.
+
+Ask for confirmation before leaving an active run.
+
+17. CAMERA SYSTEM
+
+Implement a polished third-person camera.
+
+Features:
+
+• Smooth follow.
+
+• Adjustable camera distance.
+
+• Camera collision avoidance.
+
+• Terrain obstruction handling.
+
+• Smooth rotation.
+
+• Camera damping.
+
+• Jump anticipation.
+
+• Landing feedback.
+
+• Speed-based FOV adjustment.
+
+• Optional camera sensitivity settings.
+
+The camera should not shake excessively.
+
+Keep the player visible at all times.
+
+Avoid clipping the camera through walls.
+
+Support both keyboard/mouse and touch camera movement.
+
+18. DESKTOP CONTROLS
+
+Use a clear, consistent control scheme.
+
+ActionKeyboardMoveWASDCameraMouseJumpSpaceDouble jumpSpace in airSprintShiftSlideCtrlInteractERift PulseQGravity ShiftRPhase DashFTime BubbleTRift BridgeGHoverboardBPauseEscape 
+
+Allow players to remap controls in settings.
+
+Show the controls in an accessible in-game guide.
+
+19. MOBILE CONTROLS
+
+Mobile support is essential.
+
+Build a proper touchscreen control system.
+
+Left side
+
+Virtual analog joystick.
+
+Right side
+
+Dedicated buttons for:
+
+• Jump.
+
+• Sprint.
+
+• Slide.
+
+• Rift ability.
+
+• Interaction.
+
+Add a touch-based camera look area.
+
+Mobile UI requirements
+
+• Large touch targets.
+
+• Transparent but readable buttons.
+
+• No accidental page scrolling.
+
+• No browser zoom during gameplay.
+
+• Responsive HUD placement.
+
+• Support landscape orientation.
+
+• Handle touch cancellation correctly.
+
+• Support multiple simultaneous touch inputs.
+
+Do not simply shrink the desktop controls.
+
+Design the mobile experience independently.
+
+20. AUDIO AND SOUND DESIGN
+
+Build an immersive audio system.
+
+Environmental audio
+
+• Gentle wind.
+
+• Floating island ambience.
+
+• Waterfalls.
+
+• Jungle atmosphere.
+
+• Crystal resonance.
+
+• Futuristic city ambience.
+
+Gameplay sounds
+
+• Jump.
+
+• Double jump.
+
+• Landing.
+
+• Sliding.
+
+• Collecting items.
+
+• Rift activation.
+
+• Gravity shift.
+
+• Hoverboard acceleration.
+
+• Trick landing.
+
+• Checkpoint activation.
+
+• Mission completion.
+
+Music
+
+Use original or properly licensed music.
+
+Create distinct musical moods for each world.
+
+Provide:
+
+• Music volume.
+
+• Sound effect volume.
+
+• Master volume.
+
+• Mute option.
+
+Use audio pooling and avoid playing too many effects simultaneously.
+
+21. PARTICLE AND VISUAL EFFECTS
+
+Create a high-quality VFX system.
+
+Implement:
+
+• Rift energy trails.
+
+• Jump dust.
+
+• Landing dust.
+
+• Crystal sparkle.
+
+• Collectible pickup particles.
+
+• Hoverboard trails.
+
+• Speed streaks.
+
+• Gravity distortion.
+
+• Portal particles.
+
+• Water splashes.
+
+• Environmental floating particles.
+
+• Mission completion bursts.
+
+Effects should be beautiful without reducing performance.
+
+Use object pooling for frequently created particles.
+
+22. SAVE SYSTEM AND PLAYER ACCOUNTS
+
+Implement a proper save architecture.
+
+Players should be able to play as guests or sign in.
+
+If Firebase is enabled, use Google Authentication.
+
+Player profile
+
+Store:
+
+• Player ID.
+
+• Display name.
+
+• Character appearance.
+
+• Player level.
+
+• Experience.
+
+• Currency.
+
+• Unlocked worlds.
+
+• Unlocked cosmetics.
+
+• Completed missions.
+
+• Achievements.
+
+• Checkpoints.
+
+• Settings.
+
+Cloud saves
+
+Use Firestore for persistent player data.
+
+Requirements:
+
+• Save after meaningful progression events.
+
+• Load existing player data.
+
+• Handle network failures.
+
+• Avoid overwriting newer data with stale saves.
+
+• Provide a loading state.
+
+• Provide a clear save status.
+
+• Validate server-side progression updates.
+
+Do not trust client-submitted currency, scores, or achievement rewards.
+
+If Firebase cannot be configured, implement a functional local guest save using browser storage and design the backend so cloud saving can be added without rewriting the game.
+
+23. LEADERBOARD AND COMPETITION
+
+Create a leaderboard system.
+
+Leaderboard categories:
+
+• Fastest parkour times.
+
+• Best hoverboard race times.
+
+• Highest trick scores.
+
+• Most collectibles.
+
+• Weekly challenge scores.
+
+Include:
+
+• Player display name.
+
+• Score.
+
+• World.
+
+• Completion time.
+
+• Ranking.
+
+Provide global and personal-best views.
+
+Use server-validated submissions.
+
+If no backend connection is configured, use clearly labeled local demo data rather than pretending to show global live rankings.
+
+24. ACHIEVEMENTS
+
+Create achievements such as:
+
+• First Steps: Complete the tutorial.
+
+• Sky Explorer: Discover all Cloudbreak areas.
+
+• Rift Master: Use every Rift ability.
+
+• Speed Demon: Complete a race under its target time.
+
+• Crystal Hunter: Find 50 Prism Fragments.
+
+• Gravity Defier: Complete a gravity puzzle.
+
+• Perfect Landing: Complete a hoverboard trick combination.
+
+• Secret Seeker: Discover a hidden area.
+
+Achievements must unlock through real gameplay conditions.
+
+25. Eosen PLATFORM INTEGRATION
+
+Prepare the game for publication and integration with Eosen.
+
+Do not assume undocumented Eosen APIs or invent integration endpoints.
+
+Build a modular platform integration layer.
+
+Create:
+
+• PlatformAdapter interface.
+
+• EosenAdapter implementation.
+
+• Platform configuration.
+
+• Player identity mapping.
+
+• Game launch configuration.
+
+• Score submission interface.
+
+• Leaderboard interface.
+
+• Session and launch parameter handling.
+
+• Platform error handling.
+
+The game must work independently even when Eosen integration is unavailable.
+
+Integration requirements
+
+• Detect whether the game is launched from an external platform.
+
+• Read supported launch parameters.
+
+• Preserve supported player/session identifiers.
+
+• Provide an authentication adapter.
+
+• Provide score submission hooks.
+
+• Provide achievement submission hooks.
+
+• Provide a leaderboard adapter.
+
+• Handle unavailable platform services gracefully.
+
+• Never expose private platform credentials in frontend code.
+
+• Never fabricate successful score submissions.
+
+Keep platform-specific logic isolated from gameplay.
+
+Important
+
+Before implementing the actual Eosen connection, inspect the official Eosen developer documentation, SDK, API requirements, and submission guidelines supplied by the developer.
+
+If no documentation or credentials are available, build a clearly labeled integration-ready adapter with mock implementations for development. Do not pretend that the game is connected.
+
+Make the final build easy to host as a standalone web game and integrate with Eosen's supported publishing workflow.
+
+26. PERFORMANCE OPTIMIZATION
+
+A beautiful game is useless if it runs at 10 FPS.
+
+Optimize for both desktop and mobile.
+
+Performance targets
+
+• Target 60 FPS on capable desktop devices.
+
+• Target a stable 30-60 FPS on supported mobile devices.
+
+• Use adaptive rendering quality.
+
+• Avoid unnecessary React re-renders.
+
+• Use object pooling.
+
+• Use instanced rendering for repeated objects.
+
+• Use efficient collision shapes.
+
+• Use texture compression where supported.
+
+• Limit expensive transparent effects.
+
+• Use frustum culling.
+
+• Use level-of-detail techniques.
+
+• Dispose of unused geometries and materials.
+
+• Load assets progressively.
+
+• Keep the main gameplay responsive.
+
+Graphics settings
+
+Provide:
+
+• Low.
+
+• Medium.
+
+• High.
+
+• Ultra.
+
+Low settings should reduce particles, shadows, post-processing, and environmental detail.
+
+Do not remove essential gameplay elements when reducing graphics quality.
+
+27. LOADING SCREEN
+
+Create a premium loading screen.
+
+Show:
+
+• Game logo.
+
+• Animated Rift Core.
+
+• Loading progress.
+
+• Current loading message.
+
+• Small gameplay tips.
+
+Example tips:
+
+• "Momentum is your best friend."
+
+• "Look beyond the obvious path."
+
+• "The Rift Core can change gravity."
+
+• "Every floating island hides a secret."
+
+Do not fake a completed loading bar.
+
+Show actual asset and initialization progress where possible.
+
+28. GAMEPLAY QUALITY REQUIREMENTS
+
+These are non-negotiable.
+
+• The player must actually move.
+
+• Jumping must work.
+
+• Physics must work.
+
+• Collisions must work.
+
+• Platforms must support the player.
+
+• Moving platforms must move.
+
+• Checkpoints must save and restore positions.
+
+• Collectibles must disappear after collection.
+
+• Currency must update.
+
+• Missions must track progress.
+
+• Abilities must affect the game world.
+
+• Hoverboard movement must work.
+
+• The camera must follow the character.
+
+• The pause menu must pause gameplay.
+
+• Restart must work.
+
+• Mobile controls must work.
+
+• Progression must persist.
+
+• UI buttons must perform their advertised actions.
+
+Do not create decorative buttons with no functionality.
+
+Do not use fake gameplay screenshots as the actual game.
+
+Do not replace gameplay with a cinematic video.
+
+29. GAME TESTING AND QUALITY ASSURANCE
+
+Before declaring the project complete, test the following:
+
+Movement testing
+
+• Walking.
+
+• Running.
+
+• Sprinting.
+
+• Jumping.
+
+• Double jumping.
+
+• Landing.
+
+• Sliding.
+
+• Wall-running.
+
+• Wall-jumping.
+
+Physics testing
+
+• Platform collision.
+
+• Wall collision.
+
+• Moving platform interaction.
+
+• Gravity changes.
+
+• Falling and respawning.
+
+• Hoverboard collisions.
+
+• Physics puzzle interactions.
+
+UI testing
+
+• Main menu.
+
+• Pause.
+
+• Settings.
+
+• Inventory.
+
+• Missions.
+
+• World selection.
+
+• Customization.
+
+Save testing
+
+• Guest save.
+
+• Authentication.
+
+• Cloud save.
+
+• Reloading.
+
+• Network failure.
+
+Device testing
+
+• Desktop keyboard.
+
+• Desktop mouse.
+
+• Android touchscreen.
+
+• Different screen sizes.
+
+• Portrait and landscape behavior.
+
+Fix critical bugs before adding unnecessary cosmetic features.
+
+30. DEVELOPMENT PRIORITY
+
+Build the game in a sensible order.
+
+Do not attempt to generate four huge worlds before the core gameplay works.
+
+Phase 1: Playable foundation
+
+Build:
+
+• Game engine.
+
+• Main menu.
+
+• Nova character.
+
+• Third-person camera.
+
+• Movement.
+
+• Jumping.
+
+• Physics.
+
+• Collision.
+
+• First playable floating island.
+
+• Basic HUD.
+
+• Checkpoints.
+
+Deliver a genuinely playable experience.
+
+Phase 2: Signature gameplay
+
+Build:
+
+• Rift Core.
+
+• Gravity Shift.
+
+• Rift Pulse.
+
+• Time Bubble.
+
+• Phase Dash.
+
+• Rift Bridge.
+
+• Hoverboard.
+
+• Parkour challenges.
+
+Test each ability.
+
+Phase 3: World creation
+
+Build:
+
+• Cloudbreak Isles.
+
+• Prism Jungle.
+
+• Chromatic City.
+
+• Crystal Abyss.
+
+Create actual level routes and objectives.
+
+Phase 4: Progression
+
+Build:
+
+• Collectibles.
+
+• Missions.
+
+• Experience.
+
+• Inventory.
+
+• Customization.
+
+• Achievements.
+
+• Unlockable worlds.
+
+Phase 5: Backend and platform
+
+Build:
+
+• Player accounts.
+
+• Cloud saves.
+
+• Leaderboards.
+
+• Platform adapter.
+
+• Eosen integration preparation.
+
+Phase 6: Polish
+
+Build:
+
+• Better lighting.
+
+• Audio.
+
+• Particles.
+
+• Animations.
+
+• Loading screen.
+
+• Settings.
+
+• Mobile optimization.
+
+• Performance improvements.
+
+31. FINAL DESIGN EXPECTATIONS
+
+The finished game should feel like a polished, original indie 3D game.
+
+It must have:
+
+• An immediately recognizable identity.
+
+• A beautiful 3D environment.
+
+• A satisfying movement system.
+
+• Responsive and reliable physics.
+
+• A unique central gameplay mechanic.
+
+• A reason to explore.
+
+• A reason to improve.
+
+• A reason to return.
+
+• Meaningful progression.
+
+• Excellent mobile support.
+
+The first 30 seconds should impress players visually.
+
+The first 2 minutes should teach them the basic mechanics.
+
+The first 10 minutes should introduce enough variety to make them want to continue.
+
+Make the environment feel alive.
+
+Make movement feel satisfying.
+
+Make collectibles rewarding.
+
+Make challenges fair but exciting.
+
+Make failure encourage another attempt.
+
+Make exploration feel worthwhile.
+
+32. FINAL INSTRUCTION TO THE AI DEVELOPMENT AGENT
+
+Start building the actual application now.
+
+First inspect the project environment and select the appropriate dependencies.
+
+Then implement Phase 1 completely before moving forward.
+
+Do not respond with a plan alone.
+
+Create the files, implement the game, run the application, inspect the live preview, and fix compilation and runtime errors.
+
+When a feature cannot be completed reliably, explain the limitation and implement the best working alternative.
+
+Preserve the existing architecture when continuing development.
+
+Do not delete functioning systems when adding new features.
+
+After each phase:
+
+• Verify the build.
+
+• Test the gameplay.
+
+• Fix critical errors.
+
+• Check desktop and mobile behavior.
+
+• Continue to the next phase.
+
+Prioritize a fully playable and beautiful core game over an enormous collection of broken features.
+
+The final goal is to create NEON WILDS: RIFTBOUND, an original, colorful, visually spectacular, physics-driven 3D adventure that players will genuinely enjoy playing and sharing.
+
+Build it with care, creativity, technical discipline, and exceptional attention to detail.
